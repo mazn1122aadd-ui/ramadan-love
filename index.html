@@ -1,0 +1,75 @@
+🔎︙Searching for "<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>رسالة خاصة ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background: linear-gradient(135deg,#ffdde1,#ee9ca7);
+    text-align:center;
+    font-family:Tahoma;
+    overflow:hidden;
+}
+
+#envelope{
+    font-size:120px;
+    cursor:pointer;
+    margin-top:120px;
+    transition:0.5s;
+}
+
+#content{
+    display:none;
+    margin-top:80px;
+    animation:fade 2s ease forwards;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:scale(0.5);}
+    to{opacity:1; transform:scale(1);}
+}
+
+.heart{
+    font-size:60px;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+.message{
+    font-size:28px;
+    color:#b30059;
+    margin-top:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div id="envelope" onclick="openLetter()">✉️</div>
+
+<div id="content">
+    <div class="heart">❤️</div>
+    <div style="font-size:70px;">🌹</div>
+    <div class="message">
+        رمضان كريم يا احلا حبيبة بالدنيا كلها💋♥️
+    </div>
+</div>
+
+<script>
+function openLetter(){
+    document.getElementById("envelope").style.display="none";
+    document.getElementById("content").style.display="block";
+}
+</script>
+
+</body>
+</html>"...
